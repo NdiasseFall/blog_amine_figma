@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="./output.css" rel="stylesheet" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <title>Login</title>
+    </head>
+    <body>
+        <header class="flex justify-between items-center m-4 md:mx-14 md:my-4">
+            <div>
+                <img src="../assets/Logo.png" alt="" />
+            </div>
+            <div class="md:hidden z-10">
+                <div class="menu-burger">
+                    <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+                </div>
+                <div class="menu-cross hidden">
+                    <i class="fa-solid fa-xmark text-2xl cursor-pointer"></i>
+                </div>
+            </div>
+            <nav
+                class="invisible h-full w-full absolute left-0 top-0 bg-gray-300 flex justify-evenly items-center flex-col md:visible md:relative md:h-auto md:w-auto md:bg-transparent md:flex-row md:justify-center:space-x-4 md:gap-5"
+            >
+                <a
+                    href="index.html"
+                    class="relative inline-block text-gray-700 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full"
+                >
+                    Home
+                </a>
+                <a
+                    href="#"
+                    class="relative inline-block text-gray-700 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full"
+                >
+                    Team
+                </a>
+                <a
+                    href="signUp.html"
+                    class="text-white bg-black py-1 px-2 rounded-sm relative inline-block after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full hover:bg-transparent hover:text-black"
+                >
+                    Sign up
+                </a>
+                <a
+                    href="login.html"
+                    class="relative inline-block text-gray-700 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full"
+                >
+                    Login
+                </a>
+            </nav>
+        </header>
+        <main>
+            <div
+                class="bg-[url(../assets/forest-illustration.png)] flex flex-col justify-center h-[88vh] items-center gap-5"
+            >
+                <div class="bg-gray-300 p-3 w-sm flex gap-5">
+                    <span class="bg-black px-5 py-1 text-white w-20 text-xs"
+                        >Email</span
+                    >
+                    <input
+                        type="email"
+                        name="mail"
+                        id="mail"
+                        placeholder="Enter your email"
+                    />
+                </div>
+                <div class="bg-gray-300 p-3 w-sm flex gap-5">
+                    <span class="bg-black px-5 py-1 text-white w-20 text-xs"
+                        >Password</span
+                    >
+                    <input
+                        type="password"
+                        name="pass"
+                        id="pass"
+                        placeholder="Enter your password"
+                    />
+                </div>
+                <button
+                    type="submit"
+                    class="bg-transparent mt-10 text-white border-1 border-white px-3 rounded-sm cursor-pointer"
+                >
+                    Login
+                </button>
+            </div>
+        </main>
+    </body>
+    <script src="script.js"></script>
+</html>

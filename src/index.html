@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="./output.css" rel="stylesheet" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+        <title>Home</title>
+    </head>
+    <body>
+        <header class="flex justify-between items-center m-4 md:mx-14 md:my-4">
+            <div>
+                <img src="../assets/Logo.png" alt="" />
+            </div>
+            <div class="md:hidden z-10">
+                <div class="menu-burger">
+                    <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+                </div>
+                <div class="menu-cross hidden">
+                    <i class="fa-solid fa-xmark text-2xl cursor-pointer"></i>
+                </div>
+            </div>
+            <nav
+                class="invisible h-full w-full absolute left-0 top-0 bg-gray-300 flex justify-evenly items-center flex-col md:visible md:relative md:h-auto md:w-auto md:bg-transparent md:flex-row md:justify-center:space-x-4 md:gap-5"
+            >
+                <a
+                    href="index.html"
+                    class="relative inline-block text-gray-700 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full"
+                >
+                    Home
+                </a>
+                <a
+                    href="#"
+                    class="relative inline-block text-gray-700 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full"
+                >
+                    Team
+                </a>
+                <a
+                    href="signUp.html"
+                    class="text-white bg-black py-1 px-2 rounded-sm relative inline-block after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full hover:bg-transparent hover:text-black"
+                >
+                    Sign up
+                </a>
+                <a
+                    href="login.html"
+                    class="relative inline-block text-gray-700 after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[2px] after:w-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full"
+                >
+                    Login
+                </a>
+            </nav>
+        </header>
+        <main>
+            <div
+                class="bg-[url(../assets/forest-illustration.png)] bg-cover bg-center flex flex-col p-10 lg:p-0 lg:px-20 lg:flex-row md:bg-cover md:bg-center md:bg-no-repeat"
+            >
+                <div class="lg:mt-30">
+                    <h1 class="text-white text-5xl md:text-8xl mb-5">
+                        Welcome to Gates
+                    </h1>
+                    <p class="text-gray-300 mb-4">
+                        Get the latest news on your favourite mangas, anime and
+                        manhwa around the world!
+                    </p>
+                    <div
+                        class="bg-gray-300 w-[350px] md:w-[400px] flex justify-between items-center mb-20 mt-10 px-2 py-1"
+                    >
+                        <p class="bg-black text-white py-1 px-2.5">SUBSCRIBE</p>
+                        <input
+                            type="email"
+                            placeholder="Enter your email"
+                            class="p-1"
+                        />
+                        <button type="submit">
+                            <i
+                                class="fa-solid fa-arrow-right cursor-pointer"
+                            ></i>
+                        </button>
+                    </div>
+                </div>
+                <div>
+                    <img
+                        src="../assets/Intersect.png"
+                        alt=""
+                        class="hidden lg:h-[100vh] lg:flex"
+                    />
+                </div>
+                <div class="lg:h-[100vh] flex items-end">
+                    <ul
+                        class="flex justify-between items-center gap-5 md:gap-8 md:mb-8 text-gray-300 text-md lg:flex-col lg:gap-5"
+                    >
+                        <li class="hover:text-white hover:list-disc">Action</li>
+                        <li class="hover:text-white hover:list-disc">Comedy</li>
+                        <li class="hover:text-white hover:list-disc">Drama</li>
+                        <li class="hover:text-white hover:list-disc">
+                            Military
+                        </li>
+                        <li class="hover:text-white hover:list-disc">
+                            Fantasy
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <section class="m-5 md:m-20">
+                <h2
+                    class="text-2xl font-bold relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2 after:h-[2px] after:w-10 after:bg-black"
+                >
+                    New & Trendy
+                </h2>
+                <hr class="text-gray-300 mt-2" />
+                <div class="grid grid-cols-1 md:grid-cols-2 my-5">
+                    <div>
+                        <img
+                            src="../assets/Rectangle 39.png"
+                            alt=""
+                            class="md:h-full"
+                        />
+                    </div>
+                    <div
+                        class="bg-[url(../assets/forest-illustration.png)] bg-center bg-contain"
+                    >
+                        <div
+                            class="flex flex-col justify-center items-start h-full bg-white opacity-80 p-10"
+                        >
+                            <p>Fantasy 1 Month Ago</p>
+                            <h2 class="text-2xl font-bold">Attack On Titans</h2>
+                            <p>
+                                The CSS Grid Layout Module offers a grid-based
+                                layout system, with rows and columns, making it
+                                easier to design web pages without having to use
+                                floats and positioning.
+                            </p>
+                            <div class="w-full flex justify-between">
+                                <p>12 Min Read</p>
+                                <a href="blog-detail.html"
+                                    >Read Full
+                                    <i
+                                        class="fa-solid fa-arrow-right cursor-pointer"
+                                    ></i
+                                ></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="bg-[url(../assets/forest-illustration.png)] bg-center bg-contain order-last md:order-none"
+                    >
+                        <div
+                            class="flex flex-col justify-center items-start h-full gap-5 bg-white opacity-80 p-10"
+                        >
+                            <p>Fantasy 1 Month Ago</p>
+                            <h2 class="text-2xl font-bold">Attack On Titans</h2>
+                            <p>
+                                The CSS Grid Layout Module offers a grid-based
+                                layout system, with rows and columns, making it
+                                easier to design web pages without having to use
+                                floats and positioning.
+                            </p>
+                            <div class="w-full flex justify-between">
+                                <p>12 Min Read</p>
+                                <a href="blog-detail.html"
+                                    >Read Full
+                                    <i
+                                        class="fa-solid fa-arrow-right cursor-pointer"
+                                    ></i
+                                ></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <img
+                            src="../assets/Rectangle42.png"
+                            class="mt-10 md:mt-0 md:h-full"
+                            alt=""
+                        />
+                    </div>
+                </div>
+
+                <h2
+                    class="mt-20 text-2xl font-bold relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2 after:h-[2px] after:w-10 after:bg-black"
+                >
+                    Now Trending
+                </h2>
+                <hr class="text-gray-300 mt-2" />
+                <div
+                    class="grid grid-cols-1 mt-10 gap-15 items-center justify-center lg:grid-cols-3"
+                >
+                    <div class="w-full">
+                        <img
+                            src="../assets/Rectangle42.png"
+                            class="rounded-sm h-60 w-full md:h-80"
+                            alt=""
+                        />
+                        <div>
+                            <div
+                                class="flex flex-col justify-center items-start"
+                            >
+                                <p class="mt-2.5">Fantasy 1 Month Ago</p>
+                                <h2 class="text-2xl font-bold">
+                                    Attack On Titans
+                                </h2>
+                                <p>
+                                    The CSS Grid Layout Module offers a
+                                    grid-based layout system, with rows and
+                                    columns, making it easier to design web
+                                    pages without having to use floats and
+                                    positioning.
+                                </p>
+                                <div class="w-full flex justify-between">
+                                    <p>12 Min Read</p>
+                                    <a
+                                        >Read Full
+                                        <i
+                                            class="fa-solid fa-arrow-right cursor-pointer"
+                                        ></i
+                                    ></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full">
+                        <img
+                            src="../assets/Rectangle 33.png"
+                            class="rounded-sm h-60 w-full md:h-80"
+                            alt=""
+                        />
+                        <div>
+                            <div
+                                class="flex flex-col justify-center items-start"
+                            >
+                                <p class="mt-2.5">Fantasy 1 Month Ago</p>
+                                <h2 class="text-2xl font-bold">
+                                    Attack On Titans
+                                </h2>
+                                <p>
+                                    The CSS Grid Layout Module offers a
+                                    grid-based layout system, with rows and
+                                    columns, making it easier to design web
+                                    pages without having to use floats and
+                                    positioning.
+                                </p>
+                                <div class="w-full flex justify-between">
+                                    <p>12 Min Read</p>
+                                    <a
+                                        >Read Full
+                                        <i
+                                            class="fa-solid fa-arrow-right cursor-pointer"
+                                        ></i
+                                    ></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full">
+                        <img
+                            src="../assets/Rectangle 33 (1).png"
+                            class="rounded-sm h-60 w-full md:h-80"
+                            alt=""
+                        />
+                        <div>
+                            <div
+                                class="flex flex-col justify-center items-start"
+                            >
+                                <p class="mt-2.5">Fantasy 1 Month Ago</p>
+                                <h2 class="text-2xl font-bold">
+                                    Attack On Titans
+                                </h2>
+                                <p>
+                                    The CSS Grid Layout Module offers a
+                                    grid-based layout system, with rows and
+                                    columns, making it easier to design web
+                                    pages without having to use floats and
+                                    positioning.
+                                </p>
+                                <div class="w-full flex justify-between">
+                                    <p>12 Min Read</p>
+                                    <a
+                                        >Read Full
+                                        <i
+                                            class="fa-solid fa-arrow-right cursor-pointer"
+                                        ></i
+                                    ></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex mt-20 justify-between items-center">
+                    <h2
+                        class="text-2xl font-bold relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2 after:h-[2px] after:w-10 after:bg-black"
+                    >
+                        Short Reads
+                    </h2>
+                    <div>
+                        <i
+                            class="fa-solid fa-circle-arrow-left me-2 text-2xl cursor-pointer"
+                        ></i
+                        ><i
+                            class="fa-solid fa-circle-arrow-right text-2xl cursor-pointer"
+                        ></i>
+                    </div>
+                </div>
+
+                <hr class="text-gray-300 mt-2" />
+                <div class="grid grid-cols-1 lg:grid-cols-3 mt-10 gap-10">
+                    <div class="w-full flex justify-between gap-5">
+                        <img
+                            src="../assets/Rectangle 39.png"
+                            class="h-20 w-40"
+                            alt=""
+                        />
+                        <div>
+                            <div
+                                class="flex flex-col justify-center items-start"
+                            >
+                                <h2 class="font-medium">
+                                    Akame Ga Kill: Season finale
+                                </h2>
+                                <p class="text-sm">
+                                    Lorem ipsum dolor sit amet, consectetur
+                                    adipiscing elit
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full flex justify-between gap-5">
+                        <img
+                            src="../assets/Naruto.png"
+                            class="h-20 w-40"
+                            alt=""
+                        />
+                        <div>
+                            <div
+                                class="flex flex-col justify-center items-start"
+                            >
+                                <h2 class="font-medium">
+                                    Naruto Uzumaki: Hidden Village
+                                </h2>
+                                <p class="text-sm">
+                                    Lorem ipsum dolor sit amet, consectetur
+                                    adipiscing elit
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full flex justify-between gap-5">
+                        <img
+                            src="../assets/image 7.png"
+                            class="h-20 w-40"
+                            alt=""
+                        />
+                        <div>
+                            <div
+                                class="flex flex-col justify-center items-start"
+                            >
+                                <h2 class="font-medium">
+                                    Love juice Season Priemere
+                                </h2>
+                                <p class="text-sm">
+                                    Lorem ipsum dolor sit amet, consectetur
+                                    adipiscing elit
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2
+                    class="mt-40 text-2xl font-bold relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2 after:h-[2px] after:w-10 after:bg-black"
+                >
+                    Blog
+                </h2>
+                <hr class="text-gray-300 mt-2" />
+
+                <div
+                    class="mt-10 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2 after:h-[2px] after:w-10 after:bg-black"
+                >
+                    <ul
+                        class="flex items-center gap-6 text-xs md:text-xl font-bold"
+                    >
+                        <li class="">Action</li>
+                        <li class="">Comedy</li>
+                        <li class="">Drama</li>
+                        <li class="">Military</li>
+                        <li class="">Fantasy</li>
+                    </ul>
+                </div>
+                <hr class="text-gray-300 mt-2" />
+                <div
+                    class="flex flex-col gap-10 lg:flex-row justify-between items-center mt-10"
+                >
+                    <div
+                        class="grid grid-cols-2 gap-10 border border-gray-300 rounded-sm p-5 lg:p-10"
+                    >
+                        <div class="w-50 lg:w-80">
+                            <img
+                                src="../assets/Rectangle42.png"
+                                class="rounded-sm h-20 lg:h-60"
+                                alt=""
+                            />
+                            <div
+                                class="flex flex-col justify-center items-start"
+                            >
+                                <p
+                                    class="my-5 text-gray-500 text-xs lg:text-xl"
+                                >
+                                    Fantasy 1 Month Ago
+                                </p>
+                                <h2 class="text-md font-bold lg:text-2xl">
+                                    Attack On Titans
+                                </h2>
+                                <p
+                                    class="my-5 text-gray-500 text-xs lg:text-sm w-30 lg:w-64"
+                                >
+                                    lit. Phasellus aliquet nibh id iaculis
+                                    pharetra. Maecenas eleifend sed ex. Donec
+                                    quis magna sed felis elementum blandit nec
+                                    quis sem. Maecen.
+                                </p>
+                                <div
+                                    class="flex items-end justify-center gap-0.5 mt-10"
+                                >
+                                    <a class="text-xs lg:text-sm">Load more </a>
+                                    <i
+                                        class="fa-solid fa-arrow-right cursor-pointer text-xs lg:text-sm"
+                                    ></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1">
+                            <div class="w-full flex justify-center gap-3">
+                                <img
+                                    src="../assets/Rectangle 39.png"
+                                    class="h-10 w-10 md:h-20 md:w-30 rounded-sm"
+                                    alt=""
+                                />
+                                <div class="flex flex-col gap-1">
+                                    <h2
+                                        class="font-semibold text-xs lg:text-sm"
+                                    >
+                                        Akame Ga Kill: Season finale
+                                    </h2>
+                                    <p class="text-xs text-gray-500">
+                                        21 March 2021
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="w-full flex justify-center gap-3">
+                                <img
+                                    src="../assets/Naruto.png"
+                                    class="h-10 w-10 md:h-20 md:w-30 rounded-sm"
+                                    alt=""
+                                />
+                                <div>
+                                    <div class="flex flex-col gap-1">
+                                        <h2
+                                            class="font-semibold text-xs lg:text-sm"
+                                        >
+                                            Naruto Uzumaki: Hidden Village
+                                        </h2>
+                                        <p class="text-xs text-gray-500">
+                                            21 March 2021
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-full flex justify-center gap-3">
+                                <img
+                                    src="../assets/image 7.png"
+                                    class="h-10 w-10 md:h-20 md:w-30 rounded-sm"
+                                    alt=""
+                                />
+                                <div>
+                                    <div class="flex flex-col gap-1">
+                                        <h2
+                                            class="font-semibold text-xs lg:text-sm"
+                                        >
+                                            Love juice Season Priemere
+                                        </h2>
+                                        <p class="text-xs text-gray-500">
+                                            21 March 2021
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-full flex justify-center gap-3">
+                                <img
+                                    src="../assets/image 7.png"
+                                    class="h-10 w-10 md:h-20 md:w-30 rounded-sm"
+                                    alt=""
+                                />
+                                <div>
+                                    <div class="flex flex-col gap-1">
+                                        <h2
+                                            class="font-semibold text-xs lg:text-sm"
+                                        >
+                                            Love juice Season Priemere
+                                        </h2>
+                                        <p class="text-xs text-gray-500">
+                                            21 March 2021
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <article class="border border-gray-300 rounded-sm p-10">
+                        <span class="text-xl text-gray-700">Manga reads</span>
+                        <div class="grid grid-cols-1 gap-11 mt-5">
+                            <div class="w-60 flex justify-center gap-3">
+                                <img
+                                    src="../assets/Rectangle 39.png"
+                                    class="h-15 w-20 rounded-sm"
+                                    alt=""
+                                />
+                                <div class="flex flex-col gap-1">
+                                    <h2 class="text-sm">
+                                        Akame Ga Kill: Season finale
+                                    </h2>
+                                    <p class="text-xs text-gray-500">
+                                        21 March 2021
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="w-60 flex justify-center gap-3">
+                                <img
+                                    src="../assets/Naruto.png"
+                                    class="h-15 w-20 rounded-sm"
+                                    alt=""
+                                />
+                                <div>
+                                    <div class="flex flex-col gap-1">
+                                        <h2 class="text-sm">
+                                            Naruto Uzumaki: Hidden Village
+                                        </h2>
+                                        <p class="text-xs text-gray-500">
+                                            21 March 2021
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-60 flex justify-center gap-3">
+                                <img
+                                    src="../assets/image 7.png"
+                                    class="h-15 w-20 rounded-sm"
+                                    alt=""
+                                />
+                                <div>
+                                    <div class="flex flex-col gap-1">
+                                        <h2 class="text-sm">
+                                            Love juice Season Priemere
+                                        </h2>
+                                        <p class="text-xs text-gray-500">
+                                            21 March 2021
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-60 flex justify-center gap-3">
+                                <img
+                                    src="../assets/image 7.png"
+                                    class="h-15 w-20 rounded-sm"
+                                    alt=""
+                                />
+                                <div>
+                                    <div class="flex flex-col gap-1">
+                                        <h2 class="text-sm">
+                                            Love juice Season Priemere
+                                        </h2>
+                                        <p class="text-xs text-gray-500">
+                                            21 March 2021
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-60 flex justify-center gap-3">
+                                <img
+                                    src="../assets/image 7.png"
+                                    class="h-15 w-20 rounded-sm"
+                                    alt=""
+                                />
+                                <div>
+                                    <div class="flex flex-col gap-1">
+                                        <h2 class="text-sm">
+                                            Love juice Season Priemere
+                                        </h2>
+                                        <p class="text-xs text-gray-500">
+                                            21 March 2021
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="bg-black h-full p-10 md:p-20">
+                <div class="flex flex-col justify-between md:flex-row">
+                    <div class="mb-10">
+                        <img
+                            src="../assets/Group 52.png"
+                            alt=""
+                            class="mb-10"
+                        />
+                        <p class="text-white w-xs">
+                            Gates is a blog that focuses on Japanese art and
+                            anime. They feature information on Otaku conventions
+                            and other anime topics. Hear from famous anime
+                            filmmakers and artists as well as plenty of news
+                            about the art of cartoon creation in the Japanese
+                            culture.
+                        </p>
+                    </div>
+                    <div>
+                        <div
+                            class="bg-gray-300 w-full flex justify-between items-center px-5 py-2.5"
+                        >
+                            <p class="bg-black text-white py-1 px-2.5">
+                                SUBSCRIBE
+                            </p>
+                            <input
+                                type="email"
+                                placeholder="Enter your email"
+                                class="p-2 w-40 lg:w-2xs"
+                            />
+                            <button type="submit">
+                                <i
+                                    class="fa-solid fa-arrow-right cursor-pointer"
+                                ></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <hr class="text-gray-300 mt-2" />
+                <div class="mt-5">
+                    <p class="text-white">@copyright 2021 Gates</p>
+                </div>
+            </div>
+        </footer>
+    </body>
+    <script src="script.js"></script>
+</html>
